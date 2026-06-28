@@ -3,251 +3,893 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Micky's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Micky Abera - Professional Software Developer | Full Stack Engineer</title>
+    <meta name="description" content="Experienced software developer specializing in modern web applications, front-end architecture, and scalable solutions. Available for hire.">
+    <meta name="keywords" content="Software Developer, Web Developer, Full Stack, React, JavaScript, Portfolio">
+    <meta name="author" content="Micky Abera">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Micky Abera - Software Developer Portfolio">
+    <meta property="og:description" content="Professional software developer creating modern web solutions">
+    <meta property="og:type" content="website">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@1&family=Jost:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="shortcut icon" href="/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="assets/site.webmanifest">
 </head>
 <body>
-     <!-- header -->
-     <header>
-        <h3 class="logo">Portfolio</h3>
-        <div class="bx bx-menu" id="menu-icon"></div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Loading Screen - SIMPLIFIED -->
+    <div class="loader" id="loader" style="display: none;">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
 
-        <ul class="navlist">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#service">Service</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="Personal Portfolio.pdf" download="Mikiyas_CV" class="top-btn">Download CV</a>
-
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-text">Micky</span>
+                <span class="logo-dot">.</span>
+            </a>
+            
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#portfolio" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <a href="assets/Micky_Abera_Resume.pdf" download="Micky_Abera_CV" class="btn-resume">
+                <i class='bx bx-download'></i>
+                <span>Resume</span>
+            </a>
+            
+            <!-- Dark Mode Toggle -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <i class='bx bx-moon' id="theme-icon"></i>
+            </button>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
     </header>
 
-    <!-- home -->
-    <section class="home" id="home">
-        <div class="home-text">
-            <h3>Hello, I'm</h3>
-            <h1>Micky Abera</h1>
-            <h5>A Front-End Developer <span>From Addis Ababa,Ethiopia</span></h5>
-            <p>I'm Front-End Developer based in WDU, and I'm very<br> Passionate and dedicated to my work.</p>
-            <div class="social">
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="#"><i class='bx bxl-twitter' ></i></a>
-                <a href="#"><i class='bx bxl-linkedin' ></i></a>
-                <a href="#"><i class='bx bx-envelope' ></i></a>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-greeting">
+                    <span class="wave-emoji">👋</span>
+                    <span class="greeting-text">Hello, I'm</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Micky Abera
+                </h1>
+                
+                <div class="hero-subtitle">
+                    <span class="typing-text">Software Developer</span>
+                    <span class="cursor">|</span>
+                </div>
+                
+                <p class="hero-description">
+                    Crafting elegant, scalable web solutions with modern technologies. 
+                    Specialized in creating seamless user experiences and robust architectures.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get In Touch</span>
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary">
+                        <span>View Projects</span>
+                        <i class='bx bx-code-alt'></i>
+                    </a>
+                </div>
+                
+                <div class="hero-social">
+                    <a href="https://github.com/Mikomike2" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/micky-abera-3327a0362" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+                    <a href="https://facebook.com/miki.abera.1238" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+                        <i class='bx bxl-facebook'></i>
+                    </a>
+                    <a href="https://instagram.com/Instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">
+                        <i class='bx bxl-instagram'></i>
+                    </a>
+                    <a href="mailto:mikiabera89@gmail.com" aria-label="Email" class="social-link">
+                        <i class='bx bx-envelope'></i>
+                    </a>
+                </div>
             </div>
-            <a href="#" class="btn">About Me</a>
+            
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="image-bg"></div>
+                    <img src="images/cv1.png" alt="Micky Abera - Software Developer" class="profile-img">
+                    <div class="floating-card card-1">
+                        <i class='bx bx-code-block'></i>
+                        <span>Clean Code</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class='bx bx-devices'></i>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+            </div>
         </div>
-
-        <div class="home-img">
-            <img src="mike2.png">
-        </div>
-    </section>
-
-    <!-- Sub Section -->
-    <section class="sub-service">
-        <div class="items">
-            <div class="sub-box">
-                <div class="sub-img">
-                    <img src="target.svg">
-                </div>
-                <h3>Pixel Perfect</h3>
-                <p>Most common methods for designing websides that work well on desktop is responsive and adaptive design.</p>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
             </div>
-
-            <div class="sub-box">
-                <div class="sub-img">
-                    <img src="brush.svg">
-                </div>
-                <h3>High Quality</h3>
-                <p>Most common methods for designing websides that work well on desktop is responsive and adaptive design.</p>
-            </div>
-
-            <div class="sub-box">
-                <div class="sub-img">
-                    <img src="energy.svg">
-                </div>
-                <h3>Awsome Idea</h3>
-                <p>Most common methods for designing websides that work well on desktop is responsive and adaptive design.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- About -->
-    <section class="about" id="about">
-        <div class="about-img">
-            <img src="mike3.jpg">
-        </div>
-        <div class="about-text">
-            <h3>I'm a Front-End Developer</h3>
-            <h2>I can develop any Front-End site you want</h2>
-            <p>Hello there! I'm a web developer, and I'm very passionate and dedicated to my work. With 3 years experience as a professional web developer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the devloping process, from discussion and collaboration.</p>
-            <a href="#" class="btn">Hire Me</a>
-        </div>
-    </section>
-
-
-    <!-- portfolio -->
-    <section class="portfolio" id="portfolio">
-        <div class="heading">
-            <h3>Portfolio</h2>
-            <h2>My Amazing Work</h3>
-            <p>Most common methods for Developing website that work well on desktop is <br> responsive and adaptive Design</p>
-        </div>
-
-        <div class="portfolio-content">
-            <div class="col">
-                <img src="wr1.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
-
-            <div class="col">
-                <img src="wr2.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
-
-            <div class="col">
-                <img src="wr3.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
-
-            <div class="col">
-                <img src="miki2.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
-
-            <div class="col">
-                <img src="wr5.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
-
-            <div class="col">
-                <img src="miki.jpg">
-                <div class="layer">
-                    <h3>Web Deplopment</h3>
-                    <h5>Popup</h5>
-                </div>
-            </div>
+            <span>Scroll Down</span>
         </div>
     </section>
 
-    <!-- service -->
-    <section class="service">
-        <div class="heading" id="service">
-            <h3>Service</h2>
-            <h2>What I Do For Clients</h3>
-            <p>Most common methods for Developing website that work well on desktop is <br> responsive and adaptive Design</p>
-        </div>
-        <div class="service-content">
-            <div class="row">
-                <div class="s s-one">
-                    <img src="anchor.svg">
-                </div>
-                <h3>Web Devloping</h3>
-                <h5>Starts From <span>9999 ETB</span></h5>
-                <p>Web Deplopment refers to the design of websites that are diplayed on the internet.It usually refer to the user experience aspects of web devlopment</p>
-            </div>
-            <div class="row">
-                <div class="s s-two">
-                    <img src="physics.svg">
-                </div>
-                <h3>Web Devloping</h3>
-                <h5>Starts From <span>9999 ETB</span></h5>
-                <p>Web Deplopment refers to the design of websites that are diplayed on the internet.It usually refer to the user experience aspects of web devlopment</p>
-            </div>
-            <div class="row">
-                <div class="s s-three">
-                    <img src="contact.svg">
-                </div>
-                <h3>Web Devloping</h3>
-                <h5>Starts From <span>9999 ETB</span></h5>
-                <p>Web Deplopment refers to the design of websites that are diplayed on the internet.It usually refer to the user experience aspects of web devlopment</p>
-            </div>
-            <div class="row">
-                <div class="s s-four">
-                    <img src="web.svg">
-                </div>
-                <h3>Web Devloping</h3>
-                <h5>Starts From <span>9999 ETB</span></h5>
-                <p>Web Deplopment refers to the design of websites that are diplayed on the internet.It usually refer to the user experience aspects of web devlopment</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- work -->
-    <section class="cta">
-        <div class="heading">
-            <h2>Completed 20+ Projects <br> Successfully</h2>
-        </div>
-        <div class="cta-box">
-            <div class="wrap-one">
-                <h3>20+</h3>
-                <p>Finished Projects</p>
-            </div>
-            <div class="wrap-two">
-                <h3>35+</h3>
-                <p>Happy Customer</p>
-            </div>
-            <div class="wrap-three">
-                <h3>1K</h3>
-                <p>Global Customers</p>
-            </div>
-        </div>
-    </section>
-
-    <!--------contact---->
-	<section class="contact" id="contact">
+    <!-- Stats Section -->
+    <section class="stats">
         <div class="container">
-            <div class="center">
-                <h3>Let's talk about everything</h3>
-                <p>Don't like forms? Send me an email.</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class='bx bx-briefcase'></i>
+                    </div>
+                    <h3 class="stat-number" data-target="20">0</h3>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class='bx bx-happy'></i>
+                    </div>
+                    <h3 class="stat-number" data-target="35">0</h3>
+                    <p class="stat-label">Happy Clients</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class='bx bx-time'></i>
+                    </div>
+                    <h3 class="stat-number" data-target="3">0</h3>
+                    <p class="stat-label">Years Experience</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class='bx bx-git-branch'></i>
+                    </div>
+                    <h3 class="stat-number" data-target="1000">0</h3>
+                    <p class="stat-label">Code Commits</p>
+                </div>
             </div>
-    
-            <div class="action">
-                <!-- Updated action with Formspree endpoint -->
-                <form action="https://formspree.io/f/xpwqjbwa" method="POST">
-                    <input type="email" name="email" placeholder="Enter Your email" required>
-                    <input type="submit" name="submit" value="Submit">
-                </form>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <div class="about-img-container">
+                        <div class="img-decoration"></div>
+                        <img src="images/cv.png" alt="Micky Abera - About" class="about-img">
+                        <div class="experience-badge">
+                            <div class="badge-content">
+                                <h3>3+</h3>
+                                <p>Years<br>Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="section-header">
+                        <span class="section-tag">About Me</span>
+                        <h2 class="section-title">
+                            Turning Ideas Into <span class="highlight">Digital Reality</span>
+                        </h2>
+                    </div>
+                    
+                    <p class="about-text">
+                        I'm a passionate software developer with 3+ years of experience building modern, 
+                        user-centric web applications. I specialize in front-end development with expertise 
+                        in creating responsive, accessible, and performant solutions.
+                    </p>
+                    
+                    <p class="about-text">
+                        My approach combines technical excellence with creative problem-solving. I'm committed 
+                        to writing clean, maintainable code and staying current with industry best practices 
+                        and emerging technologies.
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class='bx bx-check-circle'></i>
+                            </div>
+                            <span>Clean, Maintainable Code</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class='bx bx-check-circle'></i>
+                            </div>
+                            <span>Responsive Design Expert</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class='bx bx-check-circle'></i>
+                            </div>
+                            <span>Performance Optimization</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class='bx bx-check-circle'></i>
+                            </div>
+                            <span>Collaborative Team Player</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Let's Work Together</span>
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">
+                    Technologies I <span class="highlight">Work With</span>
+                </h2>
+                <p class="section-description">
+                    A comprehensive toolkit for building modern, scalable web applications
+                </p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class='bx bx-code-alt'></i>
+                        </div>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class='bx bxl-html5'></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-css3'></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-javascript'></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-react'></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-typescript'></i>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-tailwind-css'></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class='bx bx-server'></i>
+                        </div>
+                        <h3>Backend & Tools</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class='bx bxl-nodejs'></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-git'></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-data'></i>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-package'></i>
+                            <span>Webpack</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-mongodb'></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bxl-firebase'></i>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class='bx bx-palette'></i>
+                        </div>
+                        <h3>Design & Others</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <i class='bx bxl-figma'></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-mobile-alt'></i>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-palette'></i>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-accessibility'></i>
+                            <span>Accessibility</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-tachometer'></i>
+                            <span>Performance</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class='bx bx-search-alt'></i>
+                            <span>SEO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">
+                    Featured <span class="highlight">Projects</span>
+                </h2>
+                <p class="section-description">
+                    Explore my recent work showcasing modern web development and creative solutions
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/wr1.jpg" alt="E-Commerce Platform Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">
+                            Full-stack e-commerce solution with payment integration, user authentication, and comprehensive admin dashboard
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/wr2.jpg" alt="Task Management System Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">CSS3</span>
+                        </div>
+                        <h3 class="project-title">Task Management System</h3>
+                        <p class="project-description">
+                            Collaborative task manager with real-time updates, team features, and intuitive drag-and-drop interface
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/wr3.jpg" alt="Creative Agency Website Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Tailwind</span>
+                            <span class="tag">Framer</span>
+                        </div>
+                        <h3 class="project-title">Creative Agency Site</h3>
+                        <p class="project-description">
+                            Modern agency website with smooth animations, interactive elements, and stunning visual design
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/miki2.jpg" alt="Weather Dashboard Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">API</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Chart.js</span>
+                        </div>
+                        <h3 class="project-title">Weather Dashboard</h3>
+                        <p class="project-description">
+                            Real-time weather application with forecasts, data visualization, and location-based services
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/wr5.jpg" alt="Social Media Platform Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Redux</span>
+                            <span class="tag">Socket.io</span>
+                        </div>
+                        <h3 class="project-title">Social Connect</h3>
+                        <p class="project-description">
+                            Social networking platform with real-time messaging, activity feeds, and user engagement features
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/miki.jpg" alt="Restaurant Booking System Project">
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <a href="#" class="action-btn" aria-label="View Live" title="View Live">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                                <a href="#" class="action-btn" aria-label="View Code" title="View Code">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3 class="project-title">Restaurant Booking</h3>
+                        <p class="project-description">
+                            Elegant restaurant website with online reservation system and menu showcase
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">
+                    What <span class="highlight">Clients Say</span>
+                </h2>
+                <p class="section-description">
+                    Feedback from satisfied clients and collaborators
+                </p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="quote-icon">
+                            <i class='bx bxs-quote-alt-left'></i>
+                        </div>
+                        <div class="rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Micky delivered exceptional work on our e-commerce platform. His attention to detail 
+                        and technical expertise exceeded our expectations. The project was delivered on time 
+                        and within budget."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-details">
+                            <h4 class="client-name">Sarah Johnson</h4>
+                            <span class="client-position">CEO, TechStart Inc.</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="quote-icon">
+                            <i class='bx bxs-quote-alt-left'></i>
+                        </div>
+                        <div class="rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Professional, responsive, and creative. Micky transformed our ideas into a beautiful, 
+                        functional website that our users love. Excellent communication throughout the process."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-details">
+                            <h4 class="client-name">David Chen</h4>
+                            <span class="client-position">Product Manager, InnovateCo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="quote-icon">
+                            <i class='bx bxs-quote-alt-left'></i>
+                        </div>
+                        <div class="rating">
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                            <i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Working with Micky was a breeze. He understood our requirements quickly and delivered 
+                        clean, maintainable code on time. I highly recommend him for any web development project."
+                    </p>
+                    <div class="client-info">
+                        <div class="client-details">
+                            <h4 class="client-name">Emma Wilson</h4>
+                            <span class="client-position">Founder, Creative Studios</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2 class="section-title">
+                            Let's Work <span class="highlight">Together</span>
+                        </h2>
+                        <p class="section-description">
+                            Have a project in mind? Let's discuss how I can help bring your ideas to life.
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class='bx bx-envelope'></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:mikiabera89@gmail.com">mikiabera89@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class='bx bx-map'></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Available for remote work worldwide</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class='bx bx-time'></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Response Time</h4>
+                                <p>Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com/Mikomike2" target="_blank" rel="noopener noreferrer" class="social-link">
+                                <i class='bx bxl-github'></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/micky-abera-3327a0362" target="_blank" rel="noopener noreferrer" class="social-link">
+                                <i class='bx bxl-linkedin'></i>
+                            </a>
+                            <a href="https://facebook.com/miki.abera.1238" target="_blank" rel="noopener noreferrer" class="social-link">
+                                <i class='bx bxl-facebook'></i>
+                            </a>
+                            <a href="https://instagram.com/Instagram" target="_blank" rel="noopener noreferrer" class="social-link">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form action="https://formspree.io/f/xpwqjbwa" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Discussion" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Send Message</span>
+                            <i class='bx bx-send'></i>
+                        </button>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
     
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Main Footer Content -->
+            <div class="footer-main">
+                <div class="footer-content">
+                    <!-- Brand Section -->
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <span class="logo-text">Micky</span>
+                            <span class="logo-dot">.</span>
+                        </a>
+                        <p class="footer-description">
+                            Passionate software developer crafting exceptional digital experiences with modern technologies and creative solutions.
+                        </p>
+                        <div class="footer-contact-info">
+                            <a href="mailto:mikiabera89@gmail.com" class="footer-email">
+                                <i class='bx bx-envelope'></i>
+                                <span>mikiabera89@gmail.com</span>
+                            </a>
+                            <a href="tel:+251" class="footer-phone">
+                                <i class='bx bx-phone'></i>
+                                <span>Available for hire</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links -->
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home"><i class='bx bx-chevron-right'></i> Home</a></li>
+                            <li><a href="#about"><i class='bx bx-chevron-right'></i> About</a></li>
+                            <li><a href="#skills"><i class='bx bx-chevron-right'></i> Skills</a></li>
+                            <li><a href="#portfolio"><i class='bx bx-chevron-right'></i> Projects</a></li>
+                            <li><a href="#contact"><i class='bx bx-chevron-right'></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Services/Expertise -->
+                    <div class="footer-links">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#skills"><i class='bx bx-chevron-right'></i> Web Development</a></li>
+                            <li><a href="#skills"><i class='bx bx-chevron-right'></i> UI/UX Design</a></li>
+                            <li><a href="#skills"><i class='bx bx-chevron-right'></i> Frontend Development</a></li>
+                            <li><a href="#skills"><i class='bx bx-chevron-right'></i> Responsive Design</a></li>
+                            <li><a href="#contact"><i class='bx bx-chevron-right'></i> Consulting</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Social & Newsletter -->
+                    <div class="footer-social">
+                        <h4>Stay Connected</h4>
+                        <p class="footer-social-text">Follow me on social media for updates and tech insights</p>
+                        <div class="footer-social-links">
+                            <a href="https://github.com/Mikomike2" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                                <i class='bx bxl-github'></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/micky-abera-3327a0362" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                                <i class='bx bxl-linkedin'></i>
+                            </a>
+                            <a href="https://facebook.com/miki.abera.1238" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                                <i class='bx bxl-facebook'></i>
+                            </a>
+                            <a href="https://instagram.com/Instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">
+                        © 2025 <span class="highlight-text">Micky Abera</span>. All rights reserved.
+                    </p>
+                    <p class="footer-credits">
+                        Crafted with <i class='bx bxs-heart heart-icon'></i> and lots of <i class='bx bx-coffee'></i>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class='bx bx-chevron-up'></i>
+    </button>
 
-	<!--------ends---->
-	<div class="ends">
-		<p>Made with by Micky Abera © 2025</p>
-	</div>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
 
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- Link to JS -->
-    <script type="text/javascript" src="script.js"></script>
+    <!-- Scripts -->
+    <script>
+        // Ensure loader disappears quickly
+        window.addEventListener('DOMContentLoaded', () => {
+            const loader = document.getElementById('loader');
+            if (loader) {
+                setTimeout(() => {
+                    loader.style.opacity = '0';
+                    setTimeout(() => {
+                        if (loader.parentNode) {
+                            loader.remove();
+                        }
+                    }, 500);
+                }, 300);
+            }
+        });
+    </script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/js/sw.js')
+                    .then(reg => console.log('Service Worker registered'))
+                    .catch(err => console.log('Service Worker registration failed'));
+            });
+        }
+    </script>
 </body>
 </html>

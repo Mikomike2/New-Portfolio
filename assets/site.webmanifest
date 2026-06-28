@@ -1,0 +1,37 @@
+{
+  "name": "Micky Abera - Professional Portfolio",
+  "short_name": "Micky Portfolio",
+  "description": "Professional software developer portfolio showcasing projects and skills",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "developer", "software"],
+  "shortcuts": [
+    {
+      "name": "View Projects",
+      "url": "/#portfolio",
+      "description": "View my latest projects"
+    },
+    {
+      "name": "Contact Me",
+      "url": "/#contact",
+      "description": "Get in touch"
+    }
+  ]
+}

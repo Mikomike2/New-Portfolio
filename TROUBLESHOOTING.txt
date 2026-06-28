@@ -1,0 +1,142 @@
+═══════════════════════════════════════════════════════════════
+   🔧 QUICK TROUBLESHOOTING GUIDE
+═══════════════════════════════════════════════════════════════
+
+PROBLEM: Stuck on "Loading Portfolio..." Screen
+───────────────────────────────────────────────────────────────
+
+✅ SOLUTION 1: Hard Refresh
+   • Press: Ctrl + Shift + R (Chrome/Edge/Firefox)
+   • Or: Ctrl + F5 (Windows)
+   • Or: Cmd + Shift + R (Mac)
+   
+✅ SOLUTION 2: Clear Cache
+   • Press F12 to open DevTools
+   • Right-click the refresh button
+   • Select "Empty Cache and Hard Reload"
+   
+✅ SOLUTION 3: Check Browser Console
+   • Press F12
+   • Go to "Console" tab
+   • Look for any red errors
+   • Most common: "Failed to load resource"
+
+═══════════════════════════════════════════════════════════════
+
+PROBLEM: Images Not Showing
+───────────────────────────────────────────────────────────────
+
+✅ CHECK:
+   • All images are in /images/ folder
+   • Filenames match exactly (case-sensitive)
+   • mike2.png exists (hero section)
+   • mike3.jpg exists (about section)
+   • wr1-6.jpg exist (projects)
+
+═══════════════════════════════════════════════════════════════
+
+PROBLEM: Dark Mode Not Working
+───────────────────────────────────────────────────────────────
+
+✅ SOLUTION:
+   • Hard refresh (Ctrl+Shift+R)
+   • Check if JavaScript is enabled
+   • Look for moon icon in top right
+   • Try clicking multiple times
+
+═══════════════════════════════════════════════════════════════
+
+PROBLEM: Styling Looks Wrong
+───────────────────────────────────────────────────────────────
+
+✅ CHECK:
+   • css/style.css file exists
+   • Clear browser cache
+   • Hard refresh page
+   • Try different browser
+
+═══════════════════════════════════════════════════════════════
+
+PROBLEM: Links Don't Work
+───────────────────────────────────────────────────────────────
+
+✅ VERIFY:
+   • Social media links:
+     - GitHub: https://github.com/Mikomike2
+     - Facebook: https://facebook.com/miki.abera.1238
+     - Instagram should work
+   
+   • Email: mikiabera89@gmail.com
+   • Resume: assets/Personal Portfolio.pdf exists
+
+═══════════════════════════════════════════════════════════════
+
+BROWSER COMPATIBILITY
+───────────────────────────────────────────────────────────────
+
+✅ BEST BROWSERS:
+   • Google Chrome (latest)
+   • Microsoft Edge (latest)
+   • Mozilla Firefox (latest)
+   • Safari (latest)
+
+❌ NOT SUPPORTED:
+   • Internet Explorer (use Edge instead)
+   • Very old browser versions
+
+═══════════════════════════════════════════════════════════════
+
+QUICK FIXES
+───────────────────────────────────────────────────────────────
+
+1. ALWAYS TRY FIRST:
+   → Hard refresh: Ctrl + Shift + R
+   → Close and reopen browser
+   → Try incognito/private mode
+
+2. CHECK FILES:
+   → index.html is in root folder
+   → css/style.css exists
+   → js/script.js exists
+   → images/ folder has all images
+
+3. BROWSER CONSOLE (F12):
+   → Look for red errors
+   → Check Network tab for failed loads
+   → Console should show welcome messages
+
+═══════════════════════════════════════════════════════════════
+
+STILL NOT WORKING?
+───────────────────────────────────────────────────────────────
+
+1. Check file structure:
+   Portfolio/
+   ├── index.html
+   ├── css/style.css
+   ├── js/script.js
+   ├── images/
+   └── assets/
+
+2. Verify all files moved correctly
+
+3. Make sure you're opening index.html from root folder
+
+4. Try opening in different browser
+
+5. Check docs/TESTING_GUIDE.md for detailed tests
+
+═══════════════════════════════════════════════════════════════
+
+CONTACT INFORMATION
+───────────────────────────────────────────────────────────────
+
+📧 Email: mikiabera89@gmail.com
+🐙 GitHub: github.com/Mikomike2
+📘 Facebook: facebook.com/miki.abera.1238
+
+═══════════════════════════════════════════════════════════════
+
+Most issues are solved with a hard refresh! (Ctrl+Shift+R)
+
+═══════════════════════════════════════════════════════════════
